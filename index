@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baptiste Mercier</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 2rem;
+    }
+    h1 {
+      margin: 0;
+    }
+    main {
+      padding: 2rem;
+    }
+    footer {
+      background: #222;
+      color: #aaa;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bienvenue sur mon site</h1>
+  </header>
+  <main>
+    <p>Salut, je suis Baptiste. Ceci est mon site personnel 🚀</p>
+  </main>
+  <footer>
+    © 2025 Baptiste Mercier
+  </footer>
+</body>
+</html>
